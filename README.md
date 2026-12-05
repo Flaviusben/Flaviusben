@@ -48,8 +48,3 @@ Unlike naive text-to-SQL utilities or cookie-cutter analytics dashboards that bl
 📊 [The Dashboard Link](projects/Power_BI_Survey_Dashboard.pbix)
 
   *Used basic data modelling and visualizaion to create a breakdown of Data Professionals' salary*
-
-## 📬 Contact Me  
-📩 Email: benfulness24@gmail.com  
-🔗 [LinkedIn](https://www.linkedin.com/in/flaviusben)  
-🔗 [GitHub](https://github.com/Flaviusben)  
